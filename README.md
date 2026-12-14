@@ -1,2 +1,10 @@
-# v0-vercel-next-js-app
-Full-stack Next.js 15 Generative UI &amp; AI Image Studio powered by Replicate &amp; Supabase (migrated cleanly to Tanker187).
+# v0 Vercel Next.js App
+
+Full-stack Next.js 15 Generative UI & Replicate Studio hosted on `Tanker187` and wired for Replicate, Supabase, and Postgres.
+
+## Verification
+```bash
+pnpm install --frozen-lockfile
+pnpm typecheck
+pnpm build
+```
